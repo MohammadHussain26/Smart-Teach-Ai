@@ -68,7 +68,7 @@ This project is especially useful for learners who want a more interactive and i
 
 1. **Clone the repository:**
 ```sh 
-git clone https://github.com/REGULA-DINESH/Smart-Teach-Ai.git
+git clone [https://github.com/MohammadHussain26/Smart-Teach-Ai.git]
 ```
 ```sh 
 cd smarthelp
